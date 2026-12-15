@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 if ! command -v docker &> /dev/null
 then
@@ -15,7 +16,11 @@ then
 
   sudo apt-get update -y
   sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
-  sudo apt-get install docker-compose -y
   sudo groupadd -f docker
-  sudo usermod -aG docker $USER
+  sudo usermod -aG docker "$USER"
 fi
+
+#todo: jak się nie uda instalacja to trzeba doinstalować pakiet
+#sudo apt install util-linux-extra   # dostarcza newgrp
+#newgrp docker
+#docker run --rm hello-world
