@@ -8,12 +8,9 @@
 |-----------|------|
 | **Traefik** | Reverse proxy, routing domen, SSL |
 | **Portainer** | GUI zarządzanie kontenerami Docker |
-| **Adminer** | GUI zarządzanie bazami danych |
-| **Mailpit** | Łapanie i podgląd maili lokalnie |
 | **Dozzle** | Podgląd logów wszystkich kontenerów |
 | **Netdata** | Monitoring zasobów (CPU, RAM, dysk) |
 | **Restic** | Klient backupów CLI |
-| **MinIO** | Lokalny S3 - miejsce docelowe dla Restic |
 
 ### Etap 2 - VPS / Sandbox
 
